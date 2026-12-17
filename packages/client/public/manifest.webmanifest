@@ -1,0 +1,19 @@
+{
+  "name": "Storm Harbor",
+  "short_name": "Storm Harbor",
+  "description": "A co-op family game for 2 to 5: each player is a different helper, and the whole crew wins or loses together.",
+  "start_url": "./#lobby",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071a26",
+  "theme_color": "#071a26",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "./"
+}
